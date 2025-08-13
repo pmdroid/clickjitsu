@@ -37,6 +37,8 @@ This is a one-day hack. Use at your own risk. Side effects may include:
 
 "Go to Amazon and add 10 rubber ducks to cart" → *chaos ensues*
 
+![example.png](assets/example.png)
+
 ## Built With
 
 - [browser-use](https://github.com/browser-use/browser-use) - The AI agent that does the actual clicking magic
